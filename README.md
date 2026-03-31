@@ -4,7 +4,7 @@ A personal portfolio website built as part of the **Practicum** course in Academ
 
 ---
 
-## 🧑‍💻 About This Project
+## About This Project
 
 This portfolio website showcases information about **Supasin Khamphayae**, a Computer Science student at Kasetsart University Sriracha Campus. The website displays two main sections:
 
@@ -13,20 +13,19 @@ This portfolio website showcases information about **Supasin Khamphayae**, a Com
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Role |
 |---|---|
 | **Vue 3** | JavaScript framework for building the UI |
 | **Vite** | Build tool and development server |
-| **SCSS (Sass)** | Structured and maintainable styling |
 | **JSON Server** | Simulates a REST API from a local JSON file |
 | **Bootstrap Icons** | Icon library used throughout the UI |
 | **Concurrently** | Runs the dev server and API server simultaneously |
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Install dependencies
 ```bash
@@ -43,11 +42,3 @@ Or run them separately:
 npm run server   # Start JSON Server at http://localhost:3001
 npm run dev      # Start Vite Dev Server at http://localhost:5173
 ```
-
----
-
-## 👤 Author
-
-**Supasin Khamphayae** | Student ID: 6730200359  
-Computer Science, Year 2 — Kasetsart University Sriracha Campus  
-GitHub: [@K400000](https://github.com/K400000)
