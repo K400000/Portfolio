@@ -1,0 +1,274 @@
+{
+  "profile": {
+    "id": 1,
+    "firstName": "Supasin",
+    "lastName": "Khamphayae",
+    "studentId": "6730200359",
+    "major": "Computer Science",
+    "university": "Kasetsart University Sriracha Campus",
+    "school": "Mary Immaculate Convent School",
+    "age": 21,
+    "year": 2,
+    "semester": 2,
+    "photo": "/src/assets/profile-photo.jpg",
+    "activities": [
+      {
+        "icon": "bi bi-people-fill",
+        "text": "President of Computer Science (Batch 28)"
+      },
+      {
+        "icon": "bi bi-shield-fill",
+        "text": "President of Cybergeek Club 2026"
+      },
+      {
+        "icon": "bi bi-display-fill",
+        "text": "Frontend Intern at Compax Tech Solutions"
+      }
+    ],
+    "socialLinks": [
+      {
+        "platform": "GitHub",
+        "icon": "bi bi-github",
+        "color": "#00D48C",
+        "url": "https://github.com/K400000"
+      },
+      {
+        "platform": "Facebook",
+        "icon": "bi bi-facebook",
+        "color": "#1877F2",
+        "url": "https://www.linkedin.com/in/supasin-khamphayae-5532453b1/"
+      },
+      {
+        "platform": "LinkedIn",
+        "icon": "bi bi-linkedin",
+        "color": "#0A66C2",
+        "url": "https://www.linkedin.com/in/supasin-khamphayae-5532453b1/"
+      },
+      {
+        "platform": "Instagram",
+        "icon": "bi bi-instagram",
+        "color": "#E1306C",
+        "url": "https://www.instagram.com/k400000_pf/"
+      }
+    ]
+  },
+  "courses": [
+    {
+      "id": "c101",
+      "year": 1,
+      "semester": 1,
+      "code": "01355101",
+      "name": "English for Everyday Life*",
+      "credits": 3,
+      "grade": "P"
+    },
+    {
+      "id": "c102",
+      "year": 1,
+      "semester": 1,
+      "code": "01355102",
+      "name": "English for University Life",
+      "credits": 3,
+      "grade": "B"
+    },
+    {
+      "id": "c103",
+      "year": 1,
+      "semester": 1,
+      "code": "01417111",
+      "name": "Calculus I",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c104",
+      "year": 1,
+      "semester": 1,
+      "code": "01418111",
+      "name": "Introduction to Computer Science",
+      "credits": 2,
+      "grade": "A"
+    },
+    {
+      "id": "c105",
+      "year": 1,
+      "semester": 1,
+      "code": "01418112",
+      "name": "Fundamental Programming Concepts",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c106",
+      "year": 1,
+      "semester": 1,
+      "code": "01418141",
+      "name": "Intellectual Properties and Professional Ethics",
+      "credits": 3,
+      "grade": "B+"
+    },
+    {
+      "id": "c107",
+      "year": 1,
+      "semester": 1,
+      "code": "01999021",
+      "name": "Thai Language for Academic and Professional Communication",
+      "credits": 3,
+      "grade": "B"
+    },
+    {
+      "id": "c108",
+      "year": 1,
+      "semester": 1,
+      "code": "01999111",
+      "name": "Knowledge of the Land",
+      "credits": 2,
+      "grade": "A"
+    },
+    {
+      "id": "c109",
+      "year": 1,
+      "semester": 1,
+      "code": "02999144",
+      "name": "Life Skill for Undergraduate Student",
+      "credits": 1,
+      "grade": "A"
+    },
+    {
+      "id": "c201",
+      "year": 1,
+      "semester": 2,
+      "code": "01175112",
+      "name": "Badminton for Health",
+      "credits": 1,
+      "grade": "A"
+    },
+    {
+      "id": "c202",
+      "year": 1,
+      "semester": 2,
+      "code": "01417322",
+      "name": "Basic Linear Algebra",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c203",
+      "year": 1,
+      "semester": 2,
+      "code": "01418113",
+      "name": "Computer Programming",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c204",
+      "year": 1,
+      "semester": 2,
+      "code": "01418131",
+      "name": "Statistical Programming",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c205",
+      "year": 1,
+      "semester": 2,
+      "code": "01418132",
+      "name": "Fundamentals of Computing",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c206",
+      "year": 1,
+      "semester": 2,
+      "code": "01999041",
+      "name": "Economics for Better Living",
+      "credits": 3,
+      "grade": "B+"
+    },
+    {
+      "id": "c207",
+      "year": 1,
+      "semester": 2,
+      "code": "03654111",
+      "name": "Aesthetics of Sport",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c301",
+      "year": 2,
+      "semester": 1,
+      "code": "01174231",
+      "name": "Introduction to Recreation",
+      "credits": 2,
+      "grade": "A"
+    },
+    {
+      "id": "c302",
+      "year": 2,
+      "semester": 1,
+      "code": "01355103",
+      "name": "English for Job Opportunities",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c303",
+      "year": 2,
+      "semester": 1,
+      "code": "01418211",
+      "name": "Software Construction",
+      "credits": 3,
+      "grade": "C+"
+    },
+    {
+      "id": "c304",
+      "year": 2,
+      "semester": 1,
+      "code": "01418223",
+      "name": "Data Science and Application Programs",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c305",
+      "year": 2,
+      "semester": 1,
+      "code": "01418231",
+      "name": "Data Structures and Algorithms",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c306",
+      "year": 2,
+      "semester": 1,
+      "code": "01418233",
+      "name": "Computer Architecture",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c307",
+      "year": 2,
+      "semester": 1,
+      "code": "02728102",
+      "name": "Pigments in Art",
+      "credits": 3,
+      "grade": "A"
+    },
+    {
+      "id": "c308",
+      "year": 2,
+      "semester": 1,
+      "code": "03752111",
+      "name": "Information Resources for Research",
+      "credits": 1,
+      "grade": "B+"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
