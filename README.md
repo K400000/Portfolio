@@ -1,112 +1,52 @@
 # 📁 Practicum Portfolio Project
 
-เว็บไซต์ Portfolio ส่วนตัวสำหรับแสดงข้อมูลนักศึกษา สร้างขึ้นเป็นส่วนหนึ่งของวิชา Practicum ปีการศึกษาที่ 2
+A personal portfolio website built as part of the **Practicum** course in Academic Year 2.
 
 ---
 
-## 🧑‍💻 เกี่ยวกับโปรเจค
+## 🧑‍💻 About This Project
 
-เว็บ Portfolio นี้แสดงข้อมูลเกี่ยวกับ **Supasin Khamphayae** นักศึกษาภาควิชา Computer Science มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตศรีราชา โดยจะแสดงข้อมูลหลัก 2 ส่วน ได้แก่
+This portfolio website showcases information about **Supasin Khamphayae**, a Computer Science student at Kasetsart University Sriracha Campus. The website displays two main sections:
 
-- **ข้อมูลโปรไฟล์** — ชื่อ รูปภาพ กิจกรรม และลิงก์โซเชียลมีเดีย
-- **ผลการเรียน** — รายวิชาและเกรดจำแนกตามปีและภาคการศึกษา
+- **Profile** — Personal information, activities, and social media links
+- **Grade Record** — Courses and grades organized by year and semester
 
 ---
 
-## 🛠️ ภาษาและเทคโนโลยีที่ใช้
+## 🛠️ Tech Stack
 
-| เทคโนโลยี | บทบาท |
+| Technology | Role |
 |---|---|
-| **Vue 3** | JavaScript Framework สำหรับสร้าง UI |
-| **Vite** | Build tool และ Dev Server |
-| **SCSS (Sass)** | จัดการ CSS ให้เป็นระเบียบ |
-| **JSON Server** | จำลอง REST API จากไฟล์ JSON |
-| **Bootstrap Icons** | ไอคอนต่าง ๆ ในเว็บ |
-| **Concurrently** | รัน Dev Server และ API Server พร้อมกัน |
+| **Vue 3** | JavaScript framework for building the UI |
+| **Vite** | Build tool and development server |
+| **SCSS (Sass)** | Structured and maintainable styling |
+| **JSON Server** | Simulates a REST API from a local JSON file |
+| **Bootstrap Icons** | Icon library used throughout the UI |
+| **Concurrently** | Runs the dev server and API server simultaneously |
 
 ---
 
-## 📂 โครงสร้างโปรเจค
+## 🚀 Getting Started
 
-```
-Practicum-Portfolio-Project/
-├── data/
-│   └── db.json          # ฐานข้อมูล JSON (ข้อมูลโปรไฟล์ + รายวิชา)
-├── src/
-│   ├── components/
-│   │   ├── Profile.vue      # แสดงข้อมูลโปรไฟล์นักศึกษา
-│   │   ├── GradeRecord.vue  # แสดงตารางผลการเรียน
-│   │   ├── Navbars.vue      # แถบนำทาง
-│   │   └── Footers.vue      # ส่วนท้ายของหน้า
-│   ├── App.vue          # Component หลัก
-│   └── main.js          # Entry point
-├── package.json         # Dependencies และ Scripts
-└── vite.config.js       # การตั้งค่า Vite
-```
-
----
-
-## 🗄️ การเก็บข้อมูล
-
-ข้อมูลทั้งหมดเก็บอยู่ในไฟล์ **`data/db.json`** แบ่งออกเป็น 2 ส่วนหลัก:
-
-### 1. `profile` — ข้อมูลส่วนตัว
-```json
-{
-  "profile": {
-    "firstName": "Supasin",
-    "lastName": "Khamphayae",
-    "studentId": "6730200359",
-    "major": "Computer Science",
-    "university": "Kasetsart University Sriracha Campus",
-    "activities": [...],
-    "socialLinks": [...]
-  }
-}
-```
-
-### 2. `courses` — รายวิชาและเกรด
-```json
-{
-  "courses": [
-    {
-      "id": "c101",
-      "year": 1,
-      "semester": 1,
-      "code": "01418112",
-      "name": "Fundamental Programming Concepts",
-      "credits": 3,
-      "grade": "A"
-    }
-  ]
-}
-```
-
-> ข้อมูลถูกดึงมาผ่าน **JSON Server** ซึ่งทำหน้าที่เป็น REST API ที่ port `3001`
-
----
-
-## 🚀 วิธีรันโปรเจค
-
-### ติดตั้ง Dependencies
+### Install dependencies
 ```bash
 npm install
 ```
 
-### รันทั้ง Frontend และ API Server พร้อมกัน
+### Run both Frontend and API Server together
 ```bash
 npm run dev:all
 ```
 
-หรือรันแยกกัน:
+Or run them separately:
 ```bash
-npm run server   # เริ่ม JSON Server ที่ http://localhost:3001
-npm run dev      # เริ่ม Vite Dev Server ที่ http://localhost:5173
+npm run server   # Start JSON Server at http://localhost:3001
+npm run dev      # Start Vite Dev Server at http://localhost:5173
 ```
 
 ---
 
-## 👤 เจ้าของโปรเจค
+## 👤 Author
 
 **Supasin Khamphayae** | Student ID: 6730200359  
 Computer Science, Year 2 — Kasetsart University Sriracha Campus  
